@@ -3,7 +3,7 @@ require 'package'
 class Rustdesk < Package
   description 'An open-source remote desktop application designed for self-hosting, as an alternative to TeamViewer.'
   homepage 'https://rustdesk.com/'
-  version '1.5.3'
+  version '1.5.4'
   license 'AGPL-3.0'
   compatibility 'aarch64 armv7l x86_64'
   min_glibc '2.37'
@@ -13,9 +13,9 @@ class Rustdesk < Package
      x86_64: "https://github.com/rustdesk/rustdesk/releases/download/#{version}/rustdesk-#{version}-x86_64.deb"
   })
   source_sha256({
-    aarch64: '2f048f748505c2a46da060cc9a6fb2ac4462bdb37db2c981f931ae4e4d6ed3d5',
-     armv7l: '2f048f748505c2a46da060cc9a6fb2ac4462bdb37db2c981f931ae4e4d6ed3d5',
-     x86_64: '81096d2f65fd43352540c351bca15bb0712a2a6f9efa4c95e9fff25cb97b3b81'
+    aarch64: '90c498a839bfccfb5eb204de639498e4d760ee2ada3e6050b21e9cede95e4c72',
+     armv7l: '90c498a839bfccfb5eb204de639498e4d760ee2ada3e6050b21e9cede95e4c72',
+     x86_64: 'a211bbc1bc90c613fc337d3d93030f0e922a37bb6c53126f3a36a3c678f0a696'
   })
 
   depends_on 'gtk3'
